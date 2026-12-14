@@ -46,8 +46,9 @@ ping-page-content-html: |
   </div>
 dsf-site-ids: |
   [
-    "klinikumchemnitz.de", "mul-ct.de", "ukaachen.de", "uk-augsburg.de", "charite.de", "ukbonn.de", "ukdd.de", "uniklinik-duesseldorf.de", "www.uk-erlangen.de", "uk-essen.de", "kgu.de",
+    "klinikumchemnitz.de", "mul-ct.de", "ukaachen.de", "uk-augsburg.de", "charite.de", "ukbonn.de", "ukdd.de", "uniklinik-duesseldorf.de", "www.uk-erlangen.de", "uk-essen.de", "unimedizin-ffm.de",
     "uniklinik-freiburg.de", "uni-giessen.de", "umg.eu", "www.medizin.uni-greifswald.de", "uk-halle.de", "uke.de", "mh-hannover.de", "ukhd.de",
     "uniklinikum-jena.de", "uk-koeln.de", "uniklinikum-leipzig.de", "www.med.uni-magdeburg.de", "unimedizin-mainz.de", "umm.de", "uni-marburg.de",
-    "lmu-klinikum.de", "mri.tum.de", "ukm.de", "ukr.de", "med.uni-rostock.de", "uks.eu", "uksh.de","medizin.uni-tuebingen.de", "uniklinik-ulm.de", "ukw.de"
+    "lmu-klinikum.de", "mri.tum.de", "ukm.de", "ukr.de", "med.uni-rostock.de", "med.uni-saarland.de", "uksh.de","medizin.uni-tuebingen.de", "uniklinik-ulm.de", "ukw.de",
+    "vivantes.de", "ukowl.de", "rub.de", "uol.de", "rbk.de"
   ]
